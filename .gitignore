@@ -1,0 +1,12 @@
+.venv/
+venv/
+.myApp/
+myApp/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.env
+.DS_store
+Thumbs.db
+.getignore
